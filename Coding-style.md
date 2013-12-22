@@ -6,9 +6,9 @@ Urwid's current version aims to be compatible with Python versions 2.4 - 2.7 and
 
 Urwid code generally follows PEP8, the Style Guide for Python Code.
 
-### from __future__
+### `from __future__`
 
-We avoid use of from __future__ imports in Urwid.
+We avoid use of `from __future__` imports.
 
 This makes the code as much like normal Python 2 code as possible, allows people to easily move code in and out of the library and avoids surprising behaviour.
 
