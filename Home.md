@@ -1,1 +1,1 @@
-[List of pages on this wiki](_pages)
+[List of pages on this wiki](wiki/_pages)
