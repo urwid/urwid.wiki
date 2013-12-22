@@ -1,1 +1,1 @@
-Welcome to the urwid wiki!
+[List of pages on this wiki](_pages)
