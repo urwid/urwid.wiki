@@ -35,9 +35,9 @@ Binary data is used in Canvas objects and when sending updates to the user's ter
 from urwid.compat import B, bytes
 ```
 
-* Use B("bindata\x00\x42\xfe") for literal binary data
-* Use bytes() for an empty binary string (eg. for joining a list of binary values)
-* Use bytes().ljust(x) for x "space" characters as binary data 
+* Use `B("bindata\x00\x42\xfe")` for literal binary data
+* Use `bytes()` for an empty binary string (eg. for joining a list of binary values)
+* Use `bytes().ljust(x)` for x "space" characters as binary data 
 
 ### Unit Tests and Doctests
 
