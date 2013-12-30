@@ -24,7 +24,7 @@ Partial list of applications using Urwid
  * [alot](https://github.com/pazz/alot) Email client based on notmuch
  * [oVirt Node](http://www.ovirt.org/Node) firmware-like slimmed down Fedora (configuration UI + installer are based on urwid)
 
-= Libraries using Urwid =
+Libraries using Urwid
 
  * [Urwid's Sàt Extensions](http://wiki.goffi.org/wiki/Urwid-satext) (urwid-satext) collection of widgets made for SàT project
 
