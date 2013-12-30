@@ -1,0 +1,31 @@
+Partial list of applications using Urwid
+
+ * [Hachoir](https://bitbucket.org/haypo/hachoir/wiki/Home) binary stream viewer/editor
+ * [Pymissile](http://scott.weston.id.au/software/pymissile/) USB missile launch controller
+ * [Speedometer](http://excess.org/speedometer/) bandwidth monitor
+ * [stsci_python](http://www.stsci.edu/resources/software_hardware/pyraf/stsci_python)
+   astronomical data analysis modules
+ * [Thousand Parsec](http://www.thousandparsec.net/tp/gettingstarted.php Thousand Parsec)
+   game development framework
+ * [Realtime GUI for the linux ipvs loadbalancer](http://sourceforge.net/projects/ipvsman/)
+ * [Debian's "reportbug" tool](http://packages.debian.org/stable/utils/reportbug)
+ * [Wicd](http://wicd.sourceforge.net) contains wicd-curses, an urwid-based interface
+ * [PuDB](http://pypi.python.org/pypi/pudb) Python Urwid Debugger
+ * [XYZCommander](http://xyzcmd.syhpoon.name/) a visual shell/file manager (BETA)
+ * [Mercurial-easy](http://www.ivy.fr/mercurial/easy/) Console UI for Mercurial
+ * [jsonwidget](http://blog.robla.net/2010/jsonwidget-python/) schema-based JSON editor
+ * [Salut à Toi](http://sat.goffi.org) (or SàT) XMPP (Jabber) client (ALPHA)
+ * [bpython](http://bpython-interpreter.org/) a fancy interface to the Python interpreter with experimental urwid display
+ * [mitmproxy](http://mitmproxy.org/index.html) an SSL-capable man-in-the-middle proxy
+ * [nymp](https://github.com/thammi/nymp) an XMMS2 client with a tree view of your music collection
+ * [videotop](https://github.com/intnull/videotop) A console browser for online videos for websites like youtube
+ * [d0xbase](https://sourceforge.net/projects/d0xbase/) Database about people, old-school style, like in the movies
+ * [turses](https://github.com/alejandrogomez/turses) a Twitter client for the console
+ * [alot](https://github.com/pazz/alot) Email client based on notmuch
+ * [oVirt Node](http://www.ovirt.org/Node) firmware-like slimmed down Fedora (configuration UI + installer are based on urwid)
+
+= Libraries using Urwid =
+
+ * [Urwid's Sàt Extensions](http://wiki.goffi.org/wiki/Urwid-satext) (urwid-satext) collection of widgets made for SàT project
+
+If you know of others, please add them to this page.
