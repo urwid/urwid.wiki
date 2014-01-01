@@ -1,5 +1,7 @@
 NOTE: OSS development is rarely truly planned, but these are the things I have a big interest in implementing soon
 
+[old development pages](https://excess.org/urwid/wiki/Development)
+
 ### detached_display module
 
 * this would be awesome for debugging urwid apps
