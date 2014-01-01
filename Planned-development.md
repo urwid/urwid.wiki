@@ -1,4 +1,4 @@
-NOTE: OSS development rarely truly planned, but these are the things I have a big interest in implementing soon
+NOTE: OSS development is rarely truly planned, but these are the things I have a big interest in implementing soon
 
 ### detached_display module
 
