@@ -24,6 +24,7 @@ Partial list of applications using Urwid
  * [alot](https://github.com/pazz/alot) Email client based on notmuch
  * [oVirt Node](http://www.ovirt.org/Node) firmware-like slimmed down Fedora (configuration UI + installer are based on urwid)
  * [IAmKevinCA](http://iamkevin.ca/) A personal profile website built upon a terminal emulator using uwid.  There is also a telnet interface to the same Python urwid app.
+ * [Lyvi](http://ok100.github.io/lyvi/) Command-line lyrics (and more!) viewer.
 
 Libraries using Urwid
 
