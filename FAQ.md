@@ -30,5 +30,5 @@ Or you can just hold the SHIFT key while clicking and dragging in to get the nor
 
 ### Why are box borders not displayed correctly on the linux vconsole?
 
-To correctly displya all characters you need to use an UTF-8 font. You might need to install additional console fonts, which typically reside in `/lib/kbd/consolefonts/`. One of the fonts which is known to work is `LatArCyrHeb-16`.
+To correctly display all characters you need to use an UTF-8 font. You might need to install additional console fonts, which typically reside in `/lib/kbd/consolefonts/`. One of the fonts which is known to work is `LatArCyrHeb-16`.
 Sometimes it is also necessary to call `setfonts`.
