@@ -27,3 +27,8 @@ By default Urwid's MainLoop tells the terminal that it will handle mouse input s
 If you wrote this program and you want to disable Urwid's mouse handling you can set handle_mouse=False when creating your MainLoop or screen object.
 
 Or you can just hold the SHIFT key while clicking and dragging in to get the normal select text/copy behavior.
+
+### Why are box borders not displayed correctly on the linux vconsole?
+
+To correctly displya all characters you will probably need to install additional console fonts, which typically reside in `/lib/kbd/consolefonts/`.
+Sometimes it is also necessary to call `setfonts`.
