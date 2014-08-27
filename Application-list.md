@@ -26,6 +26,7 @@ Partial list of applications using Urwid
  * [IAmKevinCA](http://iamkevin.ca/) A personal profile website built upon a terminal emulator using uwid.  There is also a telnet interface to the same Python urwid app.
  * [Lyvi](http://ok100.github.io/lyvi/) Command-line lyrics (and more!) viewer.
  * [sncli](https://github.com/insanum/sncli) Simplenote Command Line Interface
+ * [todotxt-machine](https://pypi.python.org/pypi/todotxt-machine/) Interactive Todo.txt editor ([github page](https://github.com/AnthonyDiGirolamo/todotxt-machine))
 
 Libraries using Urwid
 
