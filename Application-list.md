@@ -31,5 +31,6 @@ Partial list of applications using Urwid
 Libraries using Urwid
 
  * [Urwid's Sàt Extensions](http://wiki.goffi.org/wiki/Urwid-satext) (urwid-satext) collection of widgets made for SàT project
+ * [Urwid Tree Widgets](https://github.com/pazz/urwidtrees)
 
 If you know of others, please add them to this page.
