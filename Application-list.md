@@ -27,6 +27,7 @@ Partial list of applications using Urwid
  * [Lyvi](http://ok100.github.io/lyvi/) Command-line lyrics (and more!) viewer.
  * [sncli](https://github.com/insanum/sncli) Simplenote Command Line Interface
  * [todotxt-machine](https://pypi.python.org/pypi/todotxt-machine/) Interactive Todo.txt editor ([github page](https://github.com/AnthonyDiGirolamo/todotxt-machine))
+ * [wikicurses](https://github.com/ids1024/wikicurses) MediaWiki client
 
 Libraries using Urwid
 
