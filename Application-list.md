@@ -6,7 +6,7 @@ Partial list of applications using Urwid
  * [stsci_python](http://www.stsci.edu/resources/software_hardware/pyraf/stsci_python)
    astronomical data analysis modules
  * [Thousand Parsec](http://www.thousandparsec.net/tp/gettingstarted.php Thousand Parsec)
-   game development framework
+   game development framework (discontinued)
  * [Realtime GUI for the linux ipvs loadbalancer](http://sourceforge.net/projects/ipvsman/)
  * [Debian's "reportbug" tool](http://packages.debian.org/stable/utils/reportbug)
  * [Wicd](http://wicd.sourceforge.net) contains wicd-curses, an urwid-based interface
@@ -23,7 +23,6 @@ Partial list of applications using Urwid
  * [turses](https://github.com/alejandrogomez/turses) a Twitter client for the console
  * [alot](https://github.com/pazz/alot) Email client based on notmuch
  * [oVirt Node](http://www.ovirt.org/Node) firmware-like slimmed down Fedora (configuration UI + installer are based on urwid)
- * [IAmKevinCA](http://iamkevin.ca/) A personal profile website built upon a terminal emulator using uwid.  There is also a telnet interface to the same Python urwid app.
  * [Lyvi](http://ok100.github.io/lyvi/) Command-line lyrics (and more!) viewer.
  * [sncli](https://github.com/insanum/sncli) Simplenote Command Line Interface
  * [todotxt-machine](https://pypi.python.org/pypi/todotxt-machine/) Interactive Todo.txt editor ([github page](https://github.com/AnthonyDiGirolamo/todotxt-machine))
