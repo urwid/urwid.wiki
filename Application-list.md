@@ -28,7 +28,7 @@ Partial list of applications using Urwid
  * [todotxt-machine](https://pypi.python.org/pypi/todotxt-machine/) Interactive Todo.txt editor ([github page](https://github.com/AnthonyDiGirolamo/todotxt-machine))
  * [wikicurses](https://github.com/ids1024/wikicurses) MediaWiki client
  * [gertty](https://git.openstack.org/cgit/stackforge/gertty) Gerrit code review client
- * [presentty](https://gitorious.org/presentty) Console and RST based presentation software.
+ * [presentty](https://pypi.python.org/pypi/presentty) Console and RST based presentation software.
 
 Libraries using Urwid
 
