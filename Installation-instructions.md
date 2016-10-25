@@ -6,6 +6,11 @@ Urwid is packaged as python-urwid in Debian and Ubuntu. Use your favorite packag
 apt-get install python-urwid
 ```
 
+### With [pip](https://github.com/pypa/pip)
+```
+pip install urwid
+```
+
 ### Other operating systems, system-wide install
 
 Download and extract the Urwid tarball, then run the following commands in the urwid-X.Y.Z directory as root:
