@@ -1,5 +1,6 @@
 Partial list of applications using Urwid
 
+ * [VPN Gate with proxy](https://github.com/Dragon2fly/vpngate-with-proxy) Easy to use VPN Gate client (OpenVPN) under linux, also support for networks that are behind a proxy.
  * [Hachoir](https://bitbucket.org/haypo/hachoir/wiki/Home) binary stream viewer/editor
  * [Pymissile](http://scott.weston.id.au/software/pymissile/) USB missile launch controller
  * [Speedometer](http://excess.org/speedometer/) bandwidth monitor
