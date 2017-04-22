@@ -32,6 +32,7 @@ Partial list of applications using Urwid
  * [gertty](https://git.openstack.org/cgit/stackforge/gertty) Gerrit code review client
  * [presentty](https://pypi.python.org/pypi/presentty) Console and RST based presentation software.
  * [upass](https://pypi.python.org/pypi/upass) urwid-based console interface for Password Store
+ * [usolitaire](https://github.com/eliasdorneles/usolitaire) Solitaire clone for the console
 
 Libraries using Urwid
 
