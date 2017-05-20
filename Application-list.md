@@ -33,6 +33,7 @@ Partial list of applications using Urwid
  * [presentty](https://pypi.python.org/pypi/presentty) Console and RST based presentation software.
  * [upass](https://pypi.python.org/pypi/upass) urwid-based console interface for Password Store
  * [usolitaire](https://github.com/eliasdorneles/usolitaire) Solitaire clone for the console
+ * [ECS Explorer](https://github.com/firemanphil/ecs_explorer) AWS EC2 Container Service navigator/explorer
 
 Libraries using Urwid
 
