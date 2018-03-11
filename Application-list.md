@@ -14,7 +14,9 @@ Partial list of applications using Urwid
  * [PuDB](http://pypi.python.org/pypi/pudb) Python Urwid Debugger
  * [XYZCommander](http://xyzcmd.syhpoon.name/) a visual shell/file manager (BETA)
  * [Mercurial-easy](http://www.ivy.fr/mercurial/easy/) Console UI for Mercurial
- * [jmespath.terminal](https://github.com/jmespath/jmespath.terminal) JMESPath (JSON query language) exploration tool
+ * [jmespath.terminal](https://github.com/jmespath/jmespath.terminal) JMESPath (JSON query language) exploration 
+ * [Zulip-Terminal](https://github.com/zulip/zulip-terminal) Terminal interface for [Zulip](https://zulipchat.com)
+tool
  * [jsonwidget](http://blog.robla.net/2010/jsonwidget-python/) schema-based JSON editor
  * [Salut à Toi](http://sat.goffi.org) (or SàT) XMPP (Jabber) client (ALPHA)
  * [bpython](http://bpython-interpreter.org/) a fancy interface to the Python interpreter with experimental urwid display
