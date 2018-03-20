@@ -1,12 +1,13 @@
 Partial list of applications using Urwid
 
+ * [Zulip-Terminal](https://github.com/zulip/zulip-terminal) Terminal interface for [Zulip](https://zulipchat.com)
  * [VPN Gate with proxy](https://github.com/Dragon2fly/vpngate-with-proxy) Easy to use VPN Gate client (OpenVPN) under linux, also support for networks that are behind a proxy.
- * [Hachoir](https://bitbucket.org/haypo/hachoir/wiki/Home) binary stream viewer/editor
+ * [Hachoir](https://github.com/vstinner/hachoir3) binary stream viewer/editor
  * [Pymissile](http://scott.weston.id.au/software/pymissile/) USB missile launch controller
  * [Speedometer](http://excess.org/speedometer/) bandwidth monitor
  * [stsci_python](http://www.stsci.edu/resources/software_hardware/pyraf/stsci_python)
    astronomical data analysis modules
- * [Thousand Parsec](http://www.thousandparsec.net/tp/gettingstarted.php Thousand Parsec)
+ * [Thousand Parsec](http://www.thousandparsec.net/tp/gettingstarted.php)
    game development framework (discontinued)
  * [Realtime GUI for the linux ipvs loadbalancer](http://sourceforge.net/projects/ipvsman/)
  * [Debian's "reportbug" tool](http://packages.debian.org/stable/utils/reportbug)
@@ -15,7 +16,6 @@ Partial list of applications using Urwid
  * [XYZCommander](http://xyzcmd.syhpoon.name/) a visual shell/file manager (BETA)
  * [Mercurial-easy](http://www.ivy.fr/mercurial/easy/) Console UI for Mercurial
  * [jmespath.terminal](https://github.com/jmespath/jmespath.terminal) JMESPath (JSON query language) exploration tool
- * [Zulip-Terminal](https://github.com/zulip/zulip-terminal) Terminal interface for [Zulip](https://zulipchat.com)
  * [jsonwidget](http://blog.robla.net/2010/jsonwidget-python/) schema-based JSON editor
  * [Salut à Toi](http://sat.goffi.org) (or SàT) XMPP (Jabber) client (ALPHA)
  * [bpython](http://bpython-interpreter.org/) a fancy interface to the Python interpreter with experimental urwid display
