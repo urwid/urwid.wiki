@@ -36,6 +36,7 @@ Partial list of applications using Urwid
  * [usolitaire](https://github.com/eliasdorneles/usolitaire) Solitaire clone for the console
  * [ECS Explorer](https://github.com/firemanphil/ecs_explorer) AWS EC2 Container Service navigator/explorer
  * [s-tui](https://amanusk.github.io/s-tui/) s-tui Stress terminal UI CPU monitoring tool
+ * [sclack](https://github.com/haskellcamargo/sclack)
 
 Libraries using Urwid
 
