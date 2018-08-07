@@ -37,6 +37,7 @@ Partial list of applications using Urwid
  * [ECS Explorer](https://github.com/firemanphil/ecs_explorer) AWS EC2 Container Service navigator/explorer
  * [s-tui](https://amanusk.github.io/s-tui/) s-tui Stress terminal UI CPU monitoring tool
  * [sclack](https://github.com/haskellcamargo/sclack) Console Slack client
+ * [pyrasite-memory-viewer](https://github.com/lmacken/pyrasite/blob/develop/docs/MemoryViewer.rst) View the largest objects in your process
 
 Libraries using Urwid
 
