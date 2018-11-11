@@ -27,6 +27,7 @@ Partial list of applications using Urwid
  * [Speedometer](http://excess.org/speedometer/) bandwidth monitor
  * [stsci_python](http://www.stsci.edu/resources/software_hardware/pyraf/stsci_python)
  * [s-tui](https://amanusk.github.io/s-tui/) s-tui Stress terminal UI CPU monitoring tool
+ * [tv3](https://github.com/aramiscd/tv3) A text-based not-taking application (updated fork from [terminal_velocity](https://github.com/terminal-velocity-notes/terminal_velocity), a fast note-taking app for the UNIX terminal)
  * [Thousand Parsec](http://www.thousandparsec.net/tp/gettingstarted.php)
  * [todotxt-machine](https://pypi.python.org/pypi/todotxt-machine/) Interactive Todo.txt editor ([github page](https://github.com/AnthonyDiGirolamo/todotxt-machine))
  * [turses](https://github.com/alejandrogomez/turses) a Twitter client for the console
