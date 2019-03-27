@@ -23,6 +23,7 @@ Partial list of applications using Urwid
  * [Realtime GUI for the linux ipvs loadbalancer](http://sourceforge.net/projects/ipvsman/)
  * [Salut à Toi](http://sat.goffi.org) (or SàT) XMPP (Jabber) client (ALPHA)
  * [sclack](https://github.com/haskellcamargo/sclack) Console Slack client
+ * [scli](https://github.com/isamert/scli), unofficial [TUI](https://en.wikipedia.org/wiki/Text-based_user_interface) client for [Signal Private Messenger](https://github.com/signalapp/Signal-Android)
  * [sncli](https://github.com/insanum/sncli) Simplenote Command Line Interface
  * [Speedometer](http://excess.org/speedometer/) bandwidth monitor
  * [stsci_python](http://www.stsci.edu/resources/software_hardware/pyraf/stsci_python)
