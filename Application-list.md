@@ -27,7 +27,7 @@ Partial list of applications using Urwid
  * [sncli](https://github.com/insanum/sncli) Simplenote Command Line Interface
  * [Speedometer](http://excess.org/speedometer/) bandwidth monitor
  * [stig](https://github.com/rndusr/stig) TUI/CLI frontend for the Transmission BitTorrent client
- * [streamglob](https://github.com/tonycpsu/streamglob/) A console media browser with support for MLB.tv, NHL.tv, YouTube, Instagram, and more
+ * [streamglob](https://github.com/tonycpsu/streamglob/) Console media browser with support for MLB.tv, NHL.tv, YouTube, Instagram, and more
  * [stsci_python](http://www.stsci.edu/resources/software_hardware/pyraf/stsci_python)
  * [s-tui](https://amanusk.github.io/s-tui/) s-tui Stress terminal UI CPU monitoring tool
  * [tv3](https://github.com/aramiscd/tv3) A text-based not-taking application (updated fork from [terminal_velocity](https://github.com/terminal-velocity-notes/terminal_velocity), a fast note-taking app for the UNIX terminal)
