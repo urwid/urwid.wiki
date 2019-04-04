@@ -26,6 +26,8 @@ Partial list of applications using Urwid
  * [scli](https://github.com/isamert/scli), unofficial [TUI](https://en.wikipedia.org/wiki/Text-based_user_interface) client for [Signal Private Messenger](https://github.com/signalapp/Signal-Android)
  * [sncli](https://github.com/insanum/sncli) Simplenote Command Line Interface
  * [Speedometer](http://excess.org/speedometer/) bandwidth monitor
+ * [stig](https://github.com/rndusr/stig) TUI/CLI frontend for the Transmission BitTorrent client
+ * [streamglob](https://github.com/tonycpsu/streamglob/) A console media browser with support for MLB.tv, NHL.tv, YouTube, Instagram, and more
  * [stsci_python](http://www.stsci.edu/resources/software_hardware/pyraf/stsci_python)
  * [s-tui](https://amanusk.github.io/s-tui/) s-tui Stress terminal UI CPU monitoring tool
  * [tv3](https://github.com/aramiscd/tv3) A text-based not-taking application (updated fork from [terminal_velocity](https://github.com/terminal-velocity-notes/terminal_velocity), a fast note-taking app for the UNIX terminal)
@@ -44,6 +46,7 @@ Partial list of applications using Urwid
 Libraries using Urwid
 
  * [GViewer](https://github.com/chhsiao90/gviewer) urwid based TUI Library focus on log/report display
+ * [panwid](http://github.com/tonycpsu/panwid) A collection of Urwid Widgets, including a data table and a dropdown list
  * [Sandook, ToDo list](https://github.com/ubhisat/Sandook)
  * [Urwid's Sàt Extensions](http://wiki.goffi.org/wiki/Urwid-satext) (urwid-satext) collection of widgets made for SàT project
  * [Urwid Tree Widgets](https://github.com/pazz/urwidtrees)
