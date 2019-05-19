@@ -14,6 +14,7 @@ Partial list of applications using Urwid
  * [Lyvi](http://ok100.github.io/lyvi/) Command-line lyrics (and more!) viewer.
  * [Mercurial-easy](http://www.ivy.fr/mercurial/easy/) Console UI for Mercurial
  * [mitmproxy](http://mitmproxy.org/index.html) an SSL-capable man-in-the-middle proxy
+ * [Mitzasql](https://vladbalmos.github.io/mitzasql/) - A MySQL text based client
  * [nymp](https://github.com/thammi/nymp) an XMMS2 client with a tree view of your music collection
  * [oVirt Node](http://www.ovirt.org/Node) firmware-like slimmed down Fedora (configuration UI + installer are based on urwid)
  * [presentty](https://pypi.python.org/pypi/presentty) Console and RST based presentation software.
