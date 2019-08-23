@@ -43,6 +43,7 @@ Partial list of applications using Urwid
  * [wikicurses](https://github.com/ids1024/wikicurses) MediaWiki client
  * [XYZCommander](http://xyzcmd.syhpoon.name/) a visual shell/file manager (BETA)
  * [Zulip-Terminal](https://github.com/zulip/zulip-terminal) Terminal interface for [Zulip](https://zulipchat.com)
+ * [CHN](https://github.com/ghosthamlet/CHN) Hacker news on Console with auto classifer and recommender in reactjs style code
 
 Libraries using Urwid
 
