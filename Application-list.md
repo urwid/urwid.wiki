@@ -23,6 +23,7 @@ Partial list of applications using Urwid
  * [Pymissile](http://scott.weston.id.au/software/pymissile/) USB missile launch controller
  * [pyrasite-memory-viewer](https://github.com/lmacken/pyrasite/blob/develop/docs/MemoryViewer.rst) View the largest objects in your process
  * [Realtime GUI for the linux ipvs loadbalancer](http://sourceforge.net/projects/ipvsman/)
+ * [redial](https://github.com/taypo/redial) SSH Session Manager
  * [Salut à Toi](http://sat.goffi.org) (or SàT) XMPP (Jabber) client (ALPHA)
  * [sclack](https://github.com/haskellcamargo/sclack) Console Slack client
  * [scli](https://github.com/isamert/scli), unofficial [TUI](https://en.wikipedia.org/wiki/Text-based_user_interface) client for [Signal Private Messenger](https://github.com/signalapp/Signal-Android)
@@ -31,6 +32,7 @@ Partial list of applications using Urwid
  * [stig](https://github.com/rndusr/stig) TUI/CLI frontend for the Transmission BitTorrent client
  * [streamglob](https://github.com/tonycpsu/streamglob/) Console media browser with support for MLB.tv, NHL.tv, YouTube, Instagram, and more
  * [stsci_python](http://www.stsci.edu/resources/software_hardware/pyraf/stsci_python)
+ * [subiquity](https://github.com/CanonicalLtd/subiquity) Ubuntu Server Installer
  * [s-tui](https://amanusk.github.io/s-tui/) s-tui Stress terminal UI CPU monitoring tool
  * [tv3](https://github.com/aramiscd/tv3) A text-based not-taking application (updated fork from [terminal_velocity](https://github.com/terminal-velocity-notes/terminal_velocity), a fast note-taking app for the UNIX terminal)
  * [Thousand Parsec](http://www.thousandparsec.net/tp/gettingstarted.php)
