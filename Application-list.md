@@ -12,6 +12,7 @@ Partial list of applications using Urwid
  * [Hachoir](https://github.com/vstinner/hachoir3) binary stream viewer/editor
  * [jmespath.terminal](https://github.com/jmespath/jmespath.terminal) JMESPath (JSON query language) exploration tool
  * [jsonwidget](http://blog.robla.net/2010/jsonwidget-python/) schema-based JSON editor
+ * [lookatme](https://github.com/d0c-s4vage/lookatme) Terminal-based markdown presentation tool
  * [Lyvi](http://ok100.github.io/lyvi/) Command-line lyrics (and more!) viewer.
  * [Mercurial-easy](http://www.ivy.fr/mercurial/easy/) Console UI for Mercurial
  * [mitmproxy](http://mitmproxy.org/index.html) an SSL-capable man-in-the-middle proxy
