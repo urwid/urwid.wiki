@@ -8,8 +8,8 @@ Partial list of applications using Urwid
  * [ECS Explorer](https://github.com/firemanphil/ecs_explorer) AWS EC2 Container Service navigator/explorer
    game development framework (discontinued)
  * [gertty](https://git.openstack.org/cgit/stackforge/gertty) Gerrit code review client
- * [Groove](https://github.com/stevetyler254/Groove) Search Google, Bing and DuckDuckGo from the command line
  * [Hachoir](https://github.com/vstinner/hachoir3) binary stream viewer/editor
+ * [Isearch](https://github.com/steve-tyler/ISearch) Search Google, Bing and DuckDuckGo from the command line
  * [jmespath.terminal](https://github.com/jmespath/jmespath.terminal) JMESPath (JSON query language) exploration tool
  * [jsonwidget](http://blog.robla.net/2010/jsonwidget-python/) schema-based JSON editor
  * [lookatme](https://github.com/d0c-s4vage/lookatme) Terminal-based markdown presentation tool
