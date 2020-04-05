@@ -48,6 +48,7 @@ Partial list of applications using Urwid
  * [XYZCommander](http://xyzcmd.syhpoon.name/) a visual shell/file manager (BETA)
  * [Zulip-Terminal](https://github.com/zulip/zulip-terminal) Terminal interface for [Zulip](https://zulipchat.com)
  * [CHN](https://github.com/ghosthamlet/CHN) Hacker news on Console with auto classifer and recommender in reactjs style code
+* [Check Commander](https://gitlab.com/larsfp/checkmk-commander) Checkmk client
 
 Libraries using Urwid
 
