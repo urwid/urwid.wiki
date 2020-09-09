@@ -49,6 +49,7 @@ Partial list of applications using Urwid
  * [Wicd](http://wicd.sourceforge.net) contains wicd-curses, an urwid-based interface
  * [wikicurses](https://github.com/ids1024/wikicurses) MediaWiki client
  * [XYZCommander](http://xyzcmd.syhpoon.name/) a visual shell/file manager (BETA)
+ * [Zeitzono](https://zeitzono.org/) A city based timezone converter.
  * [Zulip-Terminal](https://github.com/zulip/zulip-terminal) Terminal interface for [Zulip](https://zulipchat.com)
 
 
