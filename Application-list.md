@@ -3,6 +3,8 @@ Partial list of applications using Urwid
  * [alot](https://github.com/pazz/alot) Email client based on notmuch
    astronomical data analysis modules
  * [bpython](http://bpython-interpreter.org/) a fancy interface to the Python interpreter with experimental urwid display
+ * [Check Commander](https://gitlab.com/larsfp/checkmk-commander) Checkmk client
+ * [CHN](https://github.com/ghosthamlet/CHN) Hacker news on Console with auto classifer and recommender in reactjs style code
  * [d0xbase](https://sourceforge.net/projects/d0xbase/) Database about people, old-school style, like in the movies
  * [Debian's "reportbug" tool](http://packages.debian.org/stable/utils/reportbug)
  * [ECS Explorer](https://github.com/firemanphil/ecs_explorer) AWS EC2 Container Service navigator/explorer
@@ -48,8 +50,7 @@ Partial list of applications using Urwid
  * [wikicurses](https://github.com/ids1024/wikicurses) MediaWiki client
  * [XYZCommander](http://xyzcmd.syhpoon.name/) a visual shell/file manager (BETA)
  * [Zulip-Terminal](https://github.com/zulip/zulip-terminal) Terminal interface for [Zulip](https://zulipchat.com)
- * [CHN](https://github.com/ghosthamlet/CHN) Hacker news on Console with auto classifer and recommender in reactjs style code
-* [Check Commander](https://gitlab.com/larsfp/checkmk-commander) Checkmk client
+
 
 Libraries using Urwid
 
