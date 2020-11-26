@@ -28,6 +28,7 @@ Partial list of applications using Urwid
  * [pyrasite-memory-viewer](https://github.com/lmacken/pyrasite/blob/develop/docs/MemoryViewer.rst) View the largest objects in your process
  * [Realtime GUI for the linux ipvs loadbalancer](http://sourceforge.net/projects/ipvsman/)
  * [redial](https://github.com/taypo/redial) SSH Session Manager
+ * [rnr](https://github.com/bugnano/rnr) The RNR File Manager (RNR's Not Ranger)
  * [Salut à Toi](http://sat.goffi.org) (or SàT) XMPP (Jabber) client (ALPHA)
  * [sclack](https://github.com/haskellcamargo/sclack) Console Slack client
  * [scli](https://github.com/isamert/scli), unofficial [TUI](https://en.wikipedia.org/wiki/Text-based_user_interface) client for [Signal Private Messenger](https://github.com/signalapp/Signal-Android)
