@@ -39,6 +39,7 @@ Partial list of applications using Urwid
  * [stsci_python](http://www.stsci.edu/resources/software_hardware/pyraf/stsci_python)
  * [subiquity](https://github.com/canonical/subiquity) Ubuntu Server Installer
  * [s-tui](https://amanusk.github.io/s-tui/) s-tui Stress terminal UI CPU monitoring tool
+ * [stui](https://github.com/mil-ad/stui) A Slurm dashboard for the terminal
  * [tv3](https://github.com/aramiscd/tv3) A text-based not-taking application (updated fork from [terminal_velocity](https://github.com/terminal-velocity-notes/terminal_velocity), a fast note-taking app for the UNIX terminal)
  * [Thousand Parsec](http://www.thousandparsec.net/tp/gettingstarted.php)
  * [todotxt-machine](https://pypi.python.org/pypi/todotxt-machine/) Interactive Todo.txt editor ([github page](https://github.com/AnthonyDiGirolamo/todotxt-machine))
