@@ -7,6 +7,7 @@ Partial list of applications using Urwid
  * [CHN](https://github.com/ghosthamlet/CHN) Hacker news on Console with auto classifer and recommender in reactjs style code
  * [d0xbase](https://sourceforge.net/projects/d0xbase/) Database about people, old-school style, like in the movies
  * [Debian's "reportbug" tool](http://packages.debian.org/stable/utils/reportbug)
+ * [deltachat-cursed](https://github.com/adbenitez/deltachat-cursed), unofficial [TUI](https://en.wikipedia.org/wiki/Text-based_user_interface) client for [Delta Chat Messenger](https://github.com/deltachat/)
  * [ECS Explorer](https://github.com/firemanphil/ecs_explorer) AWS EC2 Container Service navigator/explorer
    game development framework (discontinued)
  * [gertty](https://git.openstack.org/cgit/stackforge/gertty) Gerrit code review client
