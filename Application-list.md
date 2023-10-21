@@ -52,6 +52,7 @@ Partial list of applications using Urwid
  * [VPN Gate with proxy](https://github.com/Dragon2fly/vpngate-with-proxy) Easy to use VPN Gate client (OpenVPN) under linux, also support for networks that are behind a proxy.
  * [Wicd](http://wicd.sourceforge.net) contains wicd-curses, an urwid-based interface
  * [wikicurses](https://github.com/ids1024/wikicurses) MediaWiki client
+ * [world-wall-clock](https://github.com/ddelabru/world-wall-clock), a visual multi-timezone clock
  * [XYZCommander](http://xyzcmd.syhpoon.name/) a visual shell/file manager (BETA)
  * [Zeitzono](https://zeitzono.org/) A city based timezone converter.
  * [Zulip-Terminal](https://github.com/zulip/zulip-terminal) Terminal interface for [Zulip](https://zulipchat.com)
