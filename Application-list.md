@@ -24,6 +24,7 @@ Partial list of applications using Urwid
  * [nooz](https://github.com/preetmishra/nooz) - Trending headlines right in your terminal
  * [nymp](https://github.com/thammi/nymp) an XMMS2 client with a tree view of your music collection
  * [oVirt Node](http://www.ovirt.org/Node) firmware-like slimmed down Fedora (configuration UI + installer are based on urwid)
+ * [Paracon](https://paracon.readthedocs.io/) A packet radio terminal for Linux, Mac and Window.
  * [presentty](https://pypi.python.org/pypi/presentty) Console and RST based presentation software.
  * [PuDB](http://pypi.python.org/pypi/pudb) Python Urwid Debugger
  * [Pymissile](http://scott.weston.id.au/software/pymissile/) USB missile launch controller
