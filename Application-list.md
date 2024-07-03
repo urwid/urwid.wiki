@@ -17,6 +17,7 @@ Partial list of applications using Urwid
  * [jsonwidget](http://blog.robla.net/2010/jsonwidget-python/) schema-based JSON editor
  * [lookatme](https://github.com/d0c-s4vage/lookatme) Terminal-based markdown presentation tool
  * [Lyvi](http://ok100.github.io/lyvi/) Command-line lyrics (and more!) viewer.
+ * [Marshabits](https://github.com/Jahamars/marshabits) - A routine tracker or a terminal-based program for tracking daily tasks.
  * [Mercurial-easy](http://www.ivy.fr/mercurial/easy/) Console UI for Mercurial
  * [mitmproxy](http://mitmproxy.org/index.html) an SSL-capable man-in-the-middle proxy
  * [Mitzasql](https://vladbalmos.github.io/mitzasql/) - A MySQL text based client
